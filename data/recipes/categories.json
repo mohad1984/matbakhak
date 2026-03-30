@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "categories": [
+    {
+      "ar": "طبق رئيسي",
+      "en": "Main Dish",
+      "fil": "Pangunahing Putahe",
+      "bn": "প্রধান খাবার",
+      "si": "ප්‍රධාන ආහාරය",
+      "count": 22
+    },
+    {
+      "ar": "خبز",
+      "en": "Bread",
+      "fil": "Tinapay",
+      "bn": "রুটি",
+      "si": "පාන්",
+      "count": 2
+    },
+    {
+      "ar": "حلويات",
+      "en": "Desserts",
+      "fil": "Matamis",
+      "bn": "মিষ্টান্ন",
+      "si": "අතුරු පස",
+      "count": 6
+    }
+  ]
+}

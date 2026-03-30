@@ -1,0 +1,227 @@
+{
+  "version": "1.0.0",
+  "language": "fil",
+  "total": 30,
+  "labels": {
+    "name": "Pangalan",
+    "ingredients": "Mga Sangkap",
+    "steps": "Paraan ng Pagluluto",
+    "prep_time": "Oras ng Paghahanda",
+    "servings": "Bilang ng Tao",
+    "category": "Kategorya",
+    "youtube": "Link ng Video",
+    "app": "Matbakhak"
+  },
+  "recipes": [
+    {
+      "id": "recipe_01",
+      "name": "الكبسة السعودية باللحمة على أصولها",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=XjO9pswJey4",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_02",
+      "name": "المندي اليمني",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=UMHhmDfJmHo",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_03",
+      "name": "مجبوس سمك كويتي",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=mlpzA-7E760",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_04",
+      "name": "الهريس باللحم والبصل",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=5kYmrhnBktc",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_05",
+      "name": "الجريش السعودي",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=Xfqdtb06LX0",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_06",
+      "name": "المطبق السعودي",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=WiPi4bfR_-M",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_07",
+      "name": "السليق بالحليب",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=pRMVFELhGY0",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_08",
+      "name": "المرقوق السعودي",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=FWcL3NxTLq0",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_09",
+      "name": "برياني دجاج كويتي",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=C1XCAjEqf14",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_10",
+      "name": "دجاج مشوي على الفحم بالبهارات",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=0n2e6QZ7l-k",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_11",
+      "name": "أرز بالتمر",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=_XapaoD_hJk",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_12",
+      "name": "مضغوط اللحم",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=ryYeJOk7AT8",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_13",
+      "name": "ثريد اللحم على الطريقة الخليجية",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=GIiCVLr33v8",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_14",
+      "name": "خبز رقاق خليجي",
+      "category": "Tinapay",
+      "youtube": "https://www.youtube.com/watch?v=5yUuO3IviLg",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_15",
+      "name": "اللقيمات الخليجية المقرمشة",
+      "category": "Matamis",
+      "youtube": "https://www.youtube.com/watch?v=UVnubsOqzLw",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_16",
+      "name": "كيكة قرص عقيلي",
+      "category": "Matamis",
+      "youtube": "https://www.youtube.com/watch?v=BR3lzSyclL8",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_17",
+      "name": "خبز تنور",
+      "category": "Tinapay",
+      "youtube": "https://www.youtube.com/watch?v=2otfWLSnPoU",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_18",
+      "name": "شاورما الدجاج",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=kLqWLOgHa84",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_19",
+      "name": "كباب مشوي",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=rQD1DApqkE0",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_20",
+      "name": "مرقة دجاج بالطماطم",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=C7SA6kTuA4s",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_21",
+      "name": "فتة الثريد وصفة خليجية مبتكرة",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=6HQTG2dEpuk",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_22",
+      "name": "صالونة الدجاج",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=sePZYZhWtQ0",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_23",
+      "name": "الأرز بالزعفران مع الدجاج المشوي على الطريقة الخليجية",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=qMRYtBlOM2g",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_24",
+      "name": "أرز بالحليب",
+      "category": "Matamis",
+      "youtube": "https://www.youtube.com/watch?v=eLYG0CrmzLQ",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_25",
+      "name": "خبيصة خليجية",
+      "category": "Matamis",
+      "youtube": "https://www.youtube.com/watch?v=25MNg8SEwqU",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_26",
+      "name": "العصيدة السعودية بالتمر حلى تقليدي تراثي",
+      "category": "Matamis",
+      "youtube": "https://m.youtube.com/watch?v=G-Osiq5f4As",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_27",
+      "name": "بلاليط إماراتية بالشعيرية",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=DX7a1sN5ROU",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_28",
+      "name": "لوبيا باللحمة",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=-chU57iv_NA",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_29",
+      "name": "المشاكيك العمانية مع صلصة الصبار الحامضة",
+      "category": "Pangunahing Putahe",
+      "youtube": "https://www.youtube.com/watch?v=DYh3m-EgkpY",
+      "note": "Full Filipino translation coming in v2.0"
+    },
+    {
+      "id": "recipe_30",
+      "name": "الكنافة بالفستق الحلبي",
+      "category": "Matamis",
+      "youtube": "https://www.youtube.com/watch?v=CYYssp40DXo",
+      "note": "Full Filipino translation coming in v2.0"
+    }
+  ]
+}
